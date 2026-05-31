@@ -80,12 +80,12 @@ export default function SkillsPage() {
 
                     {/* Skills grid */}
                     <div className="space-y-12">
+                        {/* Self-updating live highlight — shown first, derived from what I'm currently blogging about */}
+                        {liveTopics.length > 0 && <LiveTopics tags={liveTopics} />}
+
                         {skills.map((category) => (
                             <SkillCategory key={category.title} category={category as SkillCategoryType} />
                         ))}
-
-                        {/* Self-updating: derived from the topics I'm currently blogging about */}
-                        {liveTopics.length > 0 && <LiveTopics tags={liveTopics} />}
                     </div>
                 </div>
             </section>
@@ -115,24 +115,24 @@ const SkillCategory = memo(({ category }: { category: SkillCategoryType }) => {
 
 const LiveTopics = memo(({ tags }: { tags: LiveTag[] }) => {
     return (
-        <div className="pt-4 border-t border-white/5">
-            <div className="flex items-center gap-2 mb-4">
+        <div className="rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8">
+            <div className="flex items-center gap-2.5 mb-1.5">
                 <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
                 </span>
-                <h3 className="text-sm uppercase tracking-widest text-emerald-400/80">
+                <h3 className="text-sm uppercase tracking-widest text-gray-400">
                     Currently exploring
                 </h3>
             </div>
-            <p className="text-sm text-gray-500 mb-4 max-w-xl">
-                Auto-derived from what I&apos;m actively writing about — this updates itself as new posts go live.
+            <p className="text-sm text-gray-500 mb-5 max-w-xl">
+                What I&apos;m actively writing about — auto-updated as new posts go live.
             </p>
             <div className="flex flex-wrap gap-2">
                 {tags.map((tag) => (
                     <span
                         key={tag.name}
-                        className="px-4 py-2 text-sm text-emerald-300/90 border border-emerald-500/20 rounded-full bg-emerald-500/5 hover:border-emerald-500/50 hover:text-white hover:bg-emerald-500/10 hover:shadow-[0_0_15px_rgba(16,185,129,0.15)] transition-all duration-300 cursor-default"
+                        className="px-4 py-2 text-sm text-gray-300 border border-white/10 rounded-full bg-white/[0.03] hover:border-white/20 hover:text-white hover:bg-white/[0.06] transition-all duration-300 cursor-default"
                     >
                         {tag.name}
                     </span>
