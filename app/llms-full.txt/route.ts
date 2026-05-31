@@ -40,6 +40,10 @@ export async function GET() {
 - **Currently at:** AI Planet
 - **Website:** ${SITE_URL}
 - **Email:** omkarchebale0@gmail.com
+- **GitHub:** https://github.com/Chebaleomkar
+- **LinkedIn:** https://www.linkedin.com/in/omkar-chebale-8b251726b/
+- **Twitter:** https://twitter.com/chebalerushi (@chebalerushi)
+- **Stack Overflow:** https://stackoverflow.com/users/21063836/omkar-chebale
 
 ## Professional Summary
 AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Experienced with LangChain, LangGraph, Pinecone, MongoDB, Next.js, and Python ML ecosystems. Previously shipped AI automation at Xclusive Interiors and led engineering at RecursiveZero.

@@ -29,6 +29,7 @@ export const skills = [
       "LangChain",
       "LangGraph",
       "CrewAI",
+      "MCP",
       "Prompt Engineering",
       "Vector Databases",
       "Pinecone",

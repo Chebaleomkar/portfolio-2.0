@@ -123,6 +123,7 @@ export async function GET(request: NextRequest) {
  *   description?: string
  *   tags?: string[]
  *   external?: string
+ *   coverImage?: string
  *   isStarred?: boolean
  */
 export async function POST(request: NextRequest) {
@@ -144,7 +145,7 @@ export async function POST(request: NextRequest) {
         }
 
         const body = await request.json()
-        const { title, body: content, description, tags, external, isStarred } = body
+        const { title, body: content, description, tags, external, isStarred, coverImage } = body
 
         if (!title || typeof title !== 'string') {
             return NextResponse.json(
@@ -182,6 +183,7 @@ export async function POST(request: NextRequest) {
             content,
             tags: tags || [],
             external: external || null,
+            coverImage: coverImage || null,
             isStarred: isStarred || false,
             published: true,
         })

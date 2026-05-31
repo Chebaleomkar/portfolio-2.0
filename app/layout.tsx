@@ -1,4 +1,5 @@
 import { ThemeProvider } from '@/components/theme-provider'
+import { StructuredData } from '@/components/StructuredData'
 import { Bio } from '@/utils/data'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
@@ -60,6 +61,7 @@ export default function RootLayout({
         <link rel="alternate" type="application/rss+xml" title="Omkar Chebale - Blog" href="/feed.xml" />
         <link rel="author" href="/llms.txt" />
         <meta name="llms.txt" content="https://omkarchebale.vercel.app/llms.txt" />
+        <StructuredData />
       </head>
       <body className={inter.className}>
         <ThemeProvider

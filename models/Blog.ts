@@ -7,6 +7,7 @@ export interface IBlog extends Document {
     content: string
     tags: string[]
     external?: string
+    coverImage?: string
     published: boolean
     isStarred: boolean
     createdAt: Date
@@ -41,6 +42,10 @@ const BlogSchema = new Schema<IBlog>(
             default: [],
         },
         external: {
+            type: String,
+            default: null,
+        },
+        coverImage: {
             type: String,
             default: null,
         },

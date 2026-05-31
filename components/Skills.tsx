@@ -1,7 +1,7 @@
 "use client"
 
 import { skills } from "@/utils/data"
-import { memo } from "react"
+import { memo, useEffect, useState } from "react"
 import { ScrollReveal } from "./ScrollReveal"
 
 interface SkillCategoryType {
@@ -9,7 +9,47 @@ interface SkillCategoryType {
   skills: string[]
 }
 
+interface LiveTag {
+  name: string
+  count: number
+}
+
+/**
+ * Fetches the tags I'm actively writing about, derived from published blog
+ * posts via /api/search/suggest. This makes the "currently exploring" cloud
+ * self-updating — it reflects whatever I publish next with zero manual edits.
+ * Fully fault-tolerant: on any failure it returns [] and the block hides.
+ */
+function useLiveTopics(limit = 12): LiveTag[] {
+  const [tags, setTags] = useState<LiveTag[]>([])
+
+  useEffect(() => {
+    const controller = new AbortController()
+
+    fetch("/api/search/suggest", { signal: controller.signal })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.success && Array.isArray(data.tags)) {
+          setTags(
+            data.tags
+              .filter((t: LiveTag) => t?.name)
+              .slice(0, limit)
+          )
+        }
+      })
+      .catch(() => {
+        /* silent — static skill groups remain the source of truth */
+      })
+
+    return () => controller.abort()
+  }, [limit])
+
+  return tags
+}
+
 export const Skills = memo(() => {
+  const liveTopics = useLiveTopics()
+
   return (
     <section
       id="skills"
@@ -40,6 +80,13 @@ export const Skills = memo(() => {
               <SkillCategory category={category as SkillCategoryType} />
             </ScrollReveal>
           ))}
+
+          {/* Self-updating: derived from the topics I'm currently blogging about */}
+          {liveTopics.length > 0 && (
+            <ScrollReveal delay={skills.length * 0.1}>
+              <LiveTopics tags={liveTopics} />
+            </ScrollReveal>
+          )}
         </div>
       </div>
     </section>
@@ -69,5 +116,39 @@ const SkillCategory = memo(({ category }: { category: SkillCategoryType }) => {
   )
 })
 
+const LiveTopics = memo(({ tags }: { tags: LiveTag[] }) => {
+  return (
+    <div className="pt-4 border-t border-white/5">
+      <div className="flex items-center gap-2 mb-4">
+        <span className="relative flex h-2 w-2">
+          <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+        </span>
+        <h3 className="text-sm uppercase tracking-widest text-emerald-400/80">
+          Currently exploring
+        </h3>
+      </div>
+      <p className="text-sm text-gray-500 mb-4 max-w-xl">
+        Auto-derived from what I&apos;m actively writing about — this updates itself as new posts go live.
+      </p>
+      <div className="flex flex-wrap gap-2">
+        {tags.map((tag) => (
+          <span
+            key={tag.name}
+            className="px-4 py-2 text-sm text-emerald-300/90 border border-emerald-500/20 rounded-full
+                       bg-emerald-500/5
+                       hover:border-emerald-500/50 hover:text-white hover:bg-emerald-500/10
+                       hover:shadow-[0_0_15px_rgba(16,185,129,0.15)]
+                       transition-all duration-300 cursor-default"
+          >
+            {tag.name}
+          </span>
+        ))}
+      </div>
+    </div>
+  )
+})
+
 Skills.displayName = "Skills"
 SkillCategory.displayName = "SkillCategory"
+LiveTopics.displayName = "LiveTopics"

@@ -74,6 +74,16 @@ export async function PATCH(
             updates.published = Boolean(publishedBody)
         }
 
+        // Handle coverImage (Query params take precedence, then body)
+        const coverImageParam = searchParams.get('coverImage')
+        const coverImageBody = body.coverImage
+
+        if (coverImageParam !== null) {
+            updates.coverImage = coverImageParam || null
+        } else if (coverImageBody !== undefined) {
+            updates.coverImage = coverImageBody || null
+        }
+
         // If no valid updates provided
         if (Object.keys(updates).length === 0) {
             return NextResponse.json(

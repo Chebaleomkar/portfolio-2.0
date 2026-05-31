@@ -15,18 +15,25 @@ export async function GET() {
 
     const items = posts
         .map((post: any) => {
-            const pubDate = new Date(post.createdAt).toUTCString()
+            const parsedDate = post.createdAt ? new Date(post.createdAt) : null
+            const pubDate = parsedDate && !isNaN(parsedDate.getTime())
+                ? parsedDate.toUTCString()
+                : new Date(0).toUTCString()
             const categories = (post.tags || [])
-                .map((tag: string) => `        <category>${escapeXml(tag)}</category>`)
+                .map((tag: string) => `      <category>${escapeXml(tag)}</category>`)
                 .join('\n')
 
+            const fields = [
+                `      <title>${escapeXml(post.title)}</title>`,
+                `      <link>${SITE_URL}/blogs/${post.slug}</link>`,
+                `      <guid isPermaLink="true">${SITE_URL}/blogs/${post.slug}</guid>`,
+                `      <description>${escapeXml(post.description || '')}</description>`,
+                `      <pubDate>${pubDate}</pubDate>`,
+            ]
+            if (categories) fields.push(categories)
+
             return `    <item>
-      <title>${escapeXml(post.title)}</title>
-      <link>${SITE_URL}/blogs/${post.slug}</link>
-      <guid isPermaLink="true">${SITE_URL}/blogs/${post.slug}</guid>
-      <description>${escapeXml(post.description || '')}</description>
-      <pubDate>${pubDate}</pubDate>
-${categories}
+${fields.join('\n')}
     </item>`
         })
         .join('\n')
@@ -51,7 +58,7 @@ ${items}
 
     return new Response(rss, {
         headers: {
-            'Content-Type': 'application/xml; charset=utf-8',
+            'Content-Type': 'application/rss+xml; charset=utf-8',
             'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=600',
         },
     })
