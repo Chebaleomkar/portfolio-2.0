@@ -10,7 +10,9 @@ export interface BlogPostDetail {
     tags: string[]
     external?: string
     isStarred: boolean
+    coverImage?: string
     createdAt: string
+    updatedAt: string
 }
 
 /**
@@ -34,6 +36,8 @@ export async function getBlogPostBySlug(slug: string): Promise<BlogPostDetail | 
         tags: post.tags,
         external: post.external || undefined,
         isStarred: post.isStarred,
+        coverImage: (post as { coverImage?: string }).coverImage || undefined,
         createdAt: post.createdAt.toISOString().split('T')[0],
+        updatedAt: (post.updatedAt || post.createdAt).toISOString().split('T')[0],
     }
 }

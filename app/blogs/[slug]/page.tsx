@@ -46,6 +46,14 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
         ? `${post.description} | Tags: ${post.tags?.join(', ') || 'Tech, Development'}`
         : `Read about ${post.title} - insights on ${post.tags?.join(', ') || 'software development'} by Omkar Chebale`
 
+    // If a cover image is set, use it (resolve relative paths to absolute).
+    // Otherwise omit the images key so the opengraph-image.tsx convention auto-generates them.
+    const coverImageUrl = post.coverImage
+        ? post.coverImage.startsWith('http')
+            ? post.coverImage
+            : `${baseUrl}${post.coverImage.startsWith('/') ? '' : '/'}${post.coverImage}`
+        : null
+
     return {
         title: `${post.title} | Omkar Chebale Blog`,
         description: seoDescription,
@@ -86,15 +94,18 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
             tags: post.tags,
             section: 'Technology',
             locale: 'en_US',
-            images: [
-                {
-                    url: `${baseUrl}/og-blog.png`,
-                    width: 1200,
-                    height: 630,
-                    alt: `${post.title} - Omkar Chebale Blog`,
-                    type: 'image/png',
-                },
-            ],
+            ...(coverImageUrl
+                ? {
+                      images: [
+                          {
+                              url: coverImageUrl,
+                              width: 1200,
+                              height: 630,
+                              alt: `${post.title} - Omkar Chebale Blog`,
+                          },
+                      ],
+                  }
+                : {}),
         },
         twitter: {
             card: 'summary_large_image',
@@ -102,10 +113,14 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
             creator: '@chebalerushi',
             title: post.title,
             description: post.description || `Read ${post.title}`,
-            images: {
-                url: `${baseUrl}/og-blog.png`,
-                alt: `${post.title} - Blog by Omkar Chebale`,
-            },
+            ...(coverImageUrl
+                ? {
+                      images: {
+                          url: coverImageUrl,
+                          alt: `${post.title} - Blog by Omkar Chebale`,
+                      },
+                  }
+                : {}),
         },
         other: {
             'article:author': 'Omkar Chebale',
@@ -169,30 +184,28 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         ],
     }
 
+    const baseUrl = 'https://omkarchebale.vercel.app'
+
+    // Allow access to optional fields that may be present on the document
+    const postExtra = post as typeof post & { coverImage?: string; updatedAt?: string }
+
+    // Use the cover image (absolute) when present, otherwise the dynamic OG endpoint
+    const coverImageUrl = postExtra.coverImage
+        ? postExtra.coverImage.startsWith('http')
+            ? postExtra.coverImage
+            : `${baseUrl}${postExtra.coverImage.startsWith('/') ? '' : '/'}${postExtra.coverImage}`
+        : `${baseUrl}/blogs/${slug}/opengraph-image`
+
     const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'BlogPosting',
         headline: post.title,
         description: post.description,
-        image: 'https://omkarchebale.vercel.app/og-blog.png',
-        author: {
-            '@type': 'Person',
-            name: 'Omkar Chebale',
-            url: 'https://omkarchebale.vercel.app/about',
-            jobTitle: 'AI/ML Engineer & Full-Stack Developer',
-            sameAs: [
-                'https://github.com/Chebaleomkar',
-                'https://linkedin.com/in/omkar-chebale-8b251726b',
-                'https://twitter.com/chebalerushi',
-            ],
-        },
-        publisher: {
-            '@type': 'Person',
-            name: 'Omkar Chebale',
-            url: 'https://omkarchebale.vercel.app',
-        },
+        image: coverImageUrl,
+        author: { '@id': 'https://omkarchebale.vercel.app/#person' },
+        publisher: { '@id': 'https://omkarchebale.vercel.app/#person' },
         datePublished: post.createdAt,
-        dateModified: post.createdAt,
+        dateModified: postExtra.updatedAt || post.createdAt,
         mainEntityOfPage: {
             '@type': 'WebPage',
             '@id': `https://omkarchebale.vercel.app/blogs/${slug}`,
