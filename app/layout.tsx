@@ -61,6 +61,12 @@ export default function RootLayout({
         <link rel="alternate" type="application/rss+xml" title="Omkar Chebale - Blog" href="/feed.xml" />
         <link rel="author" href="/llms.txt" />
         <meta name="llms.txt" content="https://omkarchebale.vercel.app/llms.txt" />
+        <meta name="google-adsense-account" content="ca-pub-6194051260596048" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6194051260596048"
+          crossOrigin="anonymous"
+        />
         <StructuredData />
       </head>
       <body className={inter.className}>
