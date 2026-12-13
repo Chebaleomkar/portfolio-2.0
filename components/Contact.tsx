@@ -30,7 +30,7 @@ export const Contact = memo(() => {
 
           <div className="rounded-xl border border-white/5 bg-white/[0.02] p-6 md:p-8">
             <p className="text-gray-500 text-sm mb-3">
-              Email is the fastest way. I answer from Latur, usually the same day.
+              Email is the fastest way. I usually reply the same day.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <a

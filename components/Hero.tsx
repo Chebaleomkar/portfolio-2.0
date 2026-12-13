@@ -66,9 +66,8 @@ export const Hero = memo(() => {
               AI engineer working on agent systems, evaluation and inference
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto mt-5 leading-relaxed">
-              I build agent systems and the inference underneath them. On a law firm
-              pipeline, 98 percent agreement with a blind human review. On a prefix
-              cache, time to first token from 102.6 seconds to 1.60 seconds.
+              I build the full AI stack. Agent systems on top, the LLM inference
+              underneath.
             </p>
           </div>
 
