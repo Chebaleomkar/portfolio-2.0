@@ -158,10 +158,10 @@ export function ContactMe() {
         <p className="mt-8 text-center text-sm text-gray-600">
           Or email me directly at{' '}
           <a
-            href="mailto:chebaleomkar@gmail.com"
+            href="mailto:omkarchebale0@gmail.com"
             className="text-gray-400 hover:text-white transition-colors"
           >
-            chebaleomkar@gmail.com
+            omkarchebale0@gmail.com
           </a>
         </p>
       </div>

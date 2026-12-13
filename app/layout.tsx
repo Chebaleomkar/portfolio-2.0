@@ -8,8 +8,8 @@ import { Footer } from '@/components/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: `${Bio.name} — AI/ML Engineer | LLM Systems & Full-Stack Development`,
-  description: 'Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in LangChain, Python, Next.js, and intelligent automation.',
+  title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
+  description: 'Omkar Chebale is an AI engineer. He builds agent systems, measures them against human review, and writes inference code in C++ and CUDA. Email: omkarchebale0@gmail.com',
   keywords: [
     'Omkar Chebale', 'AI ML Engineer', 'LLM developer', 'RAG systems',
     'LangChain developer', 'machine learning engineer', 'Full-Stack Developer',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   publisher: Bio.name,
   metadataBase: new URL('https://omkarchebale.vercel.app/'),
   openGraph: {
-    title: `${Bio.name} — AI/ML Engineer | LLM Systems & Full-Stack Development`,
-    description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications with LangChain, Python, and Next.js.',
+    title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
+    description: 'AI engineer working on agent systems, evaluation and inference. Email: omkarchebale0@gmail.com',
     url: 'https://omkarchebale.vercel.app/',
     siteName: `${Bio.name} — AI/ML Engineer Portfolio`,
     locale: 'en_IN',
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${Bio.name} — AI/ML Engineer | LLM Systems & Full-Stack Development`,
+    title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
     description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications.',
     images: ['https://omkarchebale.vercel.app/profile.jpg'],
     creator: '@chebalerushi',

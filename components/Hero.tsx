@@ -1,11 +1,10 @@
 "use client"
 
 import { Bio } from "@/utils/data"
-import Link from "next/link"
 import { memo, useState, useEffect, useCallback } from "react"
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa"
-import { HiArrowDown, HiLightningBolt, HiSparkles } from "react-icons/hi"
-import { TypeAnimation } from "react-type-animation"
+import { HiArrowDown, HiMail } from "react-icons/hi"
+import { EmailLine, EMAIL } from "./EmailLine"
 import { Navbar } from "./navbar"
 
 export const Hero = memo(() => {
@@ -62,48 +61,49 @@ export const Hero = memo(() => {
               {Bio.name.trim()}
             </h1>
 
-
             {/* Brief description */}
-            <h2 className="sr-only">AI/ML Engineer specializing in LLM systems, RAG pipelines, and full-stack development</h2>
-            <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto mt-5 leading-relaxed">
-              Building production-grade AI systems, scalable web apps, and
-              automation that makes businesses move faster.
+            <h2 className="sr-only">
+              AI engineer working on agent systems, evaluation and inference
+            </h2>
+            <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto mt-5 leading-relaxed">
+              I build agent systems and the inference underneath them. On a law firm
+              pipeline, 98 percent agreement with a blind human review. On a prefix
+              cache, time to first token from 102.6 seconds to 1.60 seconds.
             </p>
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-10">
-            <Link
-              href="/blogs"
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-5">
+            <a
+              href={`mailto:${EMAIL}`}
               className="w-full sm:w-auto px-6 py-3 bg-white text-black font-medium rounded-lg
                          hover:bg-gray-200 transition-colors flex items-center justify-center gap-2"
             >
-              <HiSparkles size={18} />
-              Read My Blogs
-            </Link>
-            <button
-              onClick={() => {
-                const el = document.getElementById("contact-subject")
-                if (el) {
-                  el.scrollIntoView({ behavior: "smooth", block: "center" })
-                  setTimeout(() => el.focus(), 500)
-                }
-              }}
+              <HiMail size={18} />
+              Email me
+            </a>
+            <a
+              href={Bio.github}
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full sm:w-auto px-6 py-3 border border-gray-700 text-gray-300 font-medium rounded-lg
                          hover:bg-gray-800/50 hover:border-gray-600 transition-colors
                          flex items-center justify-center gap-2"
             >
-              <HiLightningBolt size={18} />
-              Let&apos;s Connect
-            </button>
+              <FaGithub size={18} />
+              GitHub
+            </a>
           </div>
+
+          {/* Email as copyable text */}
+          <EmailLine className="mb-10" />
 
           {/* Social links */}
           <div className="flex items-center justify-center gap-3 mb-10">
             {[
               { href: Bio.github, icon: FaGithub, label: "GitHub" },
               { href: Bio.linkedin, icon: FaLinkedin, label: "LinkedIn" },
-              { href: Bio.twitter, icon: FaTwitter, label: "Twitter" },
+              { href: Bio.twitter, icon: FaTwitter, label: "X" },
             ].map(({ href, icon: Icon, label }) => (
               <a
                 key={label}

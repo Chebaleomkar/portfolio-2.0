@@ -1,8 +1,10 @@
 import { Hero } from "@/components/Hero"
-import { Services } from "@/components/Services"
+import { Practice } from "@/components/Practice"
+import { SelectedWork } from "@/components/SelectedWork"
+import { Experience } from "@/components/Experience"
+import { ClientWork } from "@/components/ClientWork"
 import { Skills } from "@/components/Skills"
-import { FeaturedWork } from "@/components/FeaturedWork"
-import { StatsSection } from "@/components/StatsSection"
+import { Contact } from "@/components/Contact"
 import { ProfilePageStructuredData } from "@/components/StructuredData"
 
 export default function Home() {
@@ -10,10 +12,12 @@ export default function Home() {
     <>
       <ProfilePageStructuredData />
       <Hero />
-      <Services />
+      <Practice />
+      <SelectedWork />
+      <Experience />
+      <ClientWork />
       <Skills />
-      <FeaturedWork />
-      <StatsSection />
+      <Contact />
     </>
   )
 }

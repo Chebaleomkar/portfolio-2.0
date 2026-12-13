@@ -108,10 +108,17 @@ export const Footer = () => {
           {/* Right - Navigation & Info */}
           <div className="flex flex-col justify-between">
             <div>
-              <Link href="/" className="text-2xl font-bold text-white mb-8 block">
+              <Link href="/" className="text-2xl font-bold text-white mb-4 block">
                 {Bio.name.trim().split(" ")[0]}
                 <span className="text-emerald-400">.</span>
               </Link>
+
+              <a
+                href="mailto:omkarchebale0@gmail.com"
+                className="block font-mono text-sm text-gray-300 hover:text-white transition-colors mb-8 break-all"
+              >
+                omkarchebale0@gmail.com
+              </a>
 
               <nav className="space-y-3 mb-8">
                 <Link href="/blogs" className="block text-gray-400 hover:text-white transition-colors text-sm">
