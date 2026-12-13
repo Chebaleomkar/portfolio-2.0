@@ -8,7 +8,7 @@ import { Footer } from '@/components/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
+  title: `${Bio.name.trim()} — AI engineer: agent systems, evaluation, inference`,
   description: 'Omkar Chebale is an AI engineer. He builds agent systems, measures them against human review, and writes inference code in C++ and CUDA. Email: omkarchebale0@gmail.com',
   keywords: [
     'Omkar Chebale', 'AI ML Engineer', 'LLM developer', 'RAG systems',
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
   publisher: Bio.name,
   metadataBase: new URL('https://omkarchebale.vercel.app/'),
   openGraph: {
-    title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
+    title: `${Bio.name.trim()} — AI engineer: agent systems, evaluation, inference`,
     description: 'AI engineer working on agent systems, evaluation and inference. Email: omkarchebale0@gmail.com',
     url: 'https://omkarchebale.vercel.app/',
-    siteName: `${Bio.name} — AI/ML Engineer Portfolio`,
+    siteName: `${Bio.name.trim()} — AI engineer`,
     locale: 'en_IN',
     type: 'website',
     images: [
@@ -33,13 +33,13 @@ export const metadata: Metadata = {
         url: 'https://omkarchebale.vercel.app/profile.jpg',
         width: 1200,
         height: 630,
-        alt: `${Bio.name} — AI/ML Engineer building LLM systems and scalable web apps`,
+        alt: `${Bio.name.trim()}, AI engineer working on agent systems, evaluation and inference`,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${Bio.name} — AI engineer: agent systems, evaluation, inference`,
+    title: `${Bio.name.trim()} — AI engineer: agent systems, evaluation, inference`,
     description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications.',
     images: ['https://omkarchebale.vercel.app/profile.jpg'],
     creator: '@chebalerushi',
