@@ -11,10 +11,10 @@ import type { SearchSortBy } from '@/types/blog'
 
 export const metadata: Metadata = {
     title: 'Blog — AI, ML & Software Engineering | Omkar Chebale',
-    description: 'Thoughts on AI, ML, LLMs, RAG systems, and software engineering. Read about what I build, break, and learn — from LLM pipelines to full-stack React apps.',
+    description: 'Thoughts on AI, ML, LLMs, RAG systems, and software engineering. Read about what I build, break, and learn — from LangChain pipelines to full-stack React apps.',
     keywords: [
         'AI blog', 'ML blog', 'LLM tutorials', 'RAG systems', 'software engineering blog',
-        'Omkar Chebale blog', 'Next.js blog', 'Python ML',
+        'Omkar Chebale blog', 'LangChain tutorials', 'Next.js blog', 'Python ML',
         'full-stack development', 'AI engineer blog',
     ],
     openGraph: {

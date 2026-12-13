@@ -5,7 +5,7 @@ export const Bio = {
     "Full-Stack Developer",
   ],
   description:
-    "Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in Python, Next.js, and intelligent automation.",
+    "Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in LangChain, Python, Next.js, and intelligent automation.",
   github: "https://github.com/Chebaleomkar",
   resume:
     "https://drive.google.com/file/d/1_xD17Kg6MS0T0ahDAxltGXSxsccutMxr/view?usp=drive_link",
@@ -23,6 +23,9 @@ export const skills = [
       "LLMs",
       "RAG Systems",
       "Agentic Workflows",
+      "LangChain",
+      "LangGraph",
+      "CrewAI",
       "MCP",
       "Prompt Engineering",
       "Vector Databases",

@@ -46,7 +46,7 @@ export async function GET() {
 - **Stack Overflow:** https://stackoverflow.com/users/21063836/omkar-chebale
 
 ## Professional Summary
-AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Experienced with Pinecone, MongoDB, Next.js, and Python ML ecosystems.
+AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Experienced with LangChain, LangGraph, Pinecone, MongoDB, Next.js, and Python ML ecosystems.
 
 ## Site Structure
 
@@ -57,7 +57,6 @@ AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, R
 | About | ${SITE_URL}/about | Bio, experience timeline, education, social links |
 | Blog | ${SITE_URL}/blogs | Technical blog listing with search, tag filters, pagination |
 | Skills | ${SITE_URL}/skills | Complete technology stack organized by category |
-| Resume | ${SITE_URL}/omkar-chebale-resume | PDF resume viewer |
 
 ### API Endpoints (Public)
 | Endpoint | Method | Description |
@@ -89,7 +88,7 @@ AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, R
 - **Email:** Gmail SMTP via Nodemailer
 
 ## Skills by Category
-- **AI/ML:** LLMs, RAG Systems, Agentic Workflows, Pinecone, Vector Databases, Prompt Engineering
+- **AI/ML:** LLMs, RAG Systems, Agentic Workflows, LangChain, LangGraph, Pinecone, Vector Databases, Prompt Engineering
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Framer Motion
 - **Backend:** Node.js, Express, Python, FastAPI, MongoDB, PostgreSQL
 - **DevOps:** Vercel, Docker, GitHub Actions, Render

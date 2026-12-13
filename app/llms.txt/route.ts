@@ -51,10 +51,9 @@ ${blogList}
 - Stack Overflow: https://stackoverflow.com/users/21063836/omkar-chebale
 
 ## Topics Covered
-AI/ML, LLMs, RAG Systems, Agentic Workflows, Next.js, React, Node.js, MongoDB, Python, TypeScript, Full-Stack Development, Software Engineering
+AI/ML, LLMs, RAG Systems, Agentic Workflows, LangChain, LangGraph, Next.js, React, Node.js, MongoDB, Python, TypeScript, Full-Stack Development, Software Engineering
 
 ## Optional
-- [Resume](${SITE_URL}/omkar-chebale-resume): PDF resume
 - [RSS Feed](${SITE_URL}/feed.xml): RSS 2.0 feed of all blog posts
 - [Sitemap](${SITE_URL}/sitemap.xml): XML sitemap of all pages
 - [Full LLM Documentation](${SITE_URL}/llms-full.txt): Extended site docs with blog previews
