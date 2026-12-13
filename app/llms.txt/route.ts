@@ -25,10 +25,10 @@ export async function GET() {
 > Personal portfolio and technical blog at ${SITE_URL}
 
 ## About
-Omkar Chebale is an AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Currently at AI Planet.
+Omkar Chebale is an AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Previously at AI Planet (until September 2026).
 
 ## Pages
-- [Home](${SITE_URL}/): Portfolio landing — services, skills, featured work, testimonials
+- [Home](${SITE_URL}/): Portfolio landing — services, skills, featured work
 - [About](${SITE_URL}/about): Bio, experience timeline, education
 - [Blog](${SITE_URL}/blogs): Technical blog on AI, ML, and software engineering
 - [Skills](${SITE_URL}/skills): Full technology stack
@@ -51,7 +51,7 @@ ${blogList}
 - Stack Overflow: https://stackoverflow.com/users/21063836/omkar-chebale
 
 ## Topics Covered
-AI/ML, LLMs, RAG Systems, Agentic Workflows, LangChain, LangGraph, Next.js, React, Node.js, MongoDB, Python, TypeScript, Full-Stack Development, Software Engineering
+AI/ML, LLMs, RAG Systems, Agentic Workflows, Next.js, React, Node.js, MongoDB, Python, TypeScript, Full-Stack Development, Software Engineering
 
 ## Optional
 - [Resume](${SITE_URL}/omkar-chebale-resume): PDF resume

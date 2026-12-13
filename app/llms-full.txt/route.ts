@@ -37,7 +37,7 @@ export async function GET() {
 - **Name:** Omkar Chebale
 - **Role:** AI/ML Engineer & Full-Stack Developer
 - **Location:** India
-- **Currently at:** AI Planet
+- **Previously at:** AI Planet (until September 2026)
 - **Website:** ${SITE_URL}
 - **Email:** omkarchebale0@gmail.com
 - **GitHub:** https://github.com/Chebaleomkar
@@ -46,14 +46,14 @@ export async function GET() {
 - **Stack Overflow:** https://stackoverflow.com/users/21063836/omkar-chebale
 
 ## Professional Summary
-AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Experienced with LangChain, LangGraph, Pinecone, MongoDB, Next.js, and Python ML ecosystems. Previously shipped AI automation at Xclusive Interiors and led engineering at RecursiveZero.
+AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, RAG pipelines, and scalable web applications. Experienced with Pinecone, MongoDB, Next.js, and Python ML ecosystems.
 
 ## Site Structure
 
 ### Pages
 | Page | URL | Description |
 |------|-----|-------------|
-| Home | ${SITE_URL}/ | Landing page with services, skills, featured work, stats, testimonials |
+| Home | ${SITE_URL}/ | Landing page with services, skills, featured work, stats |
 | About | ${SITE_URL}/about | Bio, experience timeline, education, social links |
 | Blog | ${SITE_URL}/blogs | Technical blog listing with search, tag filters, pagination |
 | Skills | ${SITE_URL}/skills | Complete technology stack organized by category |
@@ -89,7 +89,7 @@ AI/ML Engineer and Full-Stack Developer building production-grade LLM systems, R
 - **Email:** Gmail SMTP via Nodemailer
 
 ## Skills by Category
-- **AI/ML:** LLMs, RAG Systems, Agentic Workflows, LangChain, LangGraph, Pinecone, Vector Databases, Prompt Engineering
+- **AI/ML:** LLMs, RAG Systems, Agentic Workflows, Pinecone, Vector Databases, Prompt Engineering
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Framer Motion
 - **Backend:** Node.js, Express, Python, FastAPI, MongoDB, PostgreSQL
 - **DevOps:** Vercel, Docker, GitHub Actions, Render

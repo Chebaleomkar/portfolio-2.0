@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
     title: 'About Omkar Chebale — AI/ML Engineer & Full-Stack Developer',
-    description: 'AI/ML Engineer at AI Planet building production-grade LLM systems, RAG pipelines, and scalable web applications. Previously at Xclusive Interiors and RecursiveZero.',
+    description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Previously at AI Planet and RecursiveZero.',
     keywords: [
         'Omkar Chebale', 'AI/ML Engineer', 'Full-Stack Developer', 'about',
         'LLM systems', 'RAG pipelines', 'AI Planet', 'software engineer India',

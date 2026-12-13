@@ -19,13 +19,8 @@ const personSchema = {
   image: `${BASE_URL}/profile.jpg`,
   jobTitle: 'AI/ML Engineer & Full-Stack Developer',
   description:
-    'AI/ML Engineer building production-grade LLM systems, RAG pipelines, agentic workflows, and scalable web applications with LangChain, Python, and Next.js.',
+    'AI/ML Engineer building production-grade LLM systems, RAG pipelines, agentic workflows, and scalable web applications with Python and Next.js.',
   email: 'mailto:omkarchebale0@gmail.com',
-  worksFor: {
-    '@type': 'Organization',
-    name: 'AI Planet',
-    url: 'https://aiplanet.com',
-  },
   alumniOf: {
     '@type': 'CollegeOrUniversity',
     name: 'Rajarshi Shahu Mahavidyalaya, Latur (Autonomous)',
@@ -35,7 +30,6 @@ const personSchema = {
     'Large Language Models',
     'Retrieval-Augmented Generation',
     'Agentic Workflows',
-    'LangChain',
     'Next.js',
     'Python',
     'TypeScript',

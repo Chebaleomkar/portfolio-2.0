@@ -1,6 +1,3 @@
-import { ClientReview } from "@/components/ClientReviews";
-
-
 export const Bio = {
   name: "Omkar Chebale ",
   roles: [
@@ -8,7 +5,7 @@ export const Bio = {
     "Full-Stack Developer",
   ],
   description:
-    "Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in LangChain, Python, Next.js, and intelligent automation.",
+    "Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in Python, Next.js, and intelligent automation.",
   github: "https://github.com/Chebaleomkar",
   resume:
     "https://drive.google.com/file/d/1_xD17Kg6MS0T0ahDAxltGXSxsccutMxr/view?usp=drive_link",
@@ -26,9 +23,6 @@ export const skills = [
       "LLMs",
       "RAG Systems",
       "Agentic Workflows",
-      "LangChain",
-      "LangGraph",
-      "CrewAI",
       "MCP",
       "Prompt Engineering",
       "Vector Databases",
@@ -98,9 +92,20 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    role: "Intelligence Architect (Forward Deployed Engineer)",
+    company: "Celeco Labs",
+    date: "Oct 2026 - Nov 2026",
+    color: "blue",
+    highlights: [
+      { text: "Built an {bold} for a law firm during a one-month probation", bold: "AI document pipeline" },
+      { text: "Migrated the application runtime to {bold}", bold: "AWS" },
+      { text: "Owned {bold} and release work", bold: "CI/CD" },
+    ],
+  },
+  {
     role: "AI Engineer",
     company: "AI Planet",
-    date: "Apr 2026 - Present",
+    date: "Apr 2026 - Sep 2026",
     color: "emerald",
     highlights: [
       { text: "Building {bold} and autonomous workflows to solve complex challenges", bold: "agentic AI systems" },
@@ -109,18 +114,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    role: "AI Engineer Intern",
-    company: "Xclusive Interiors Pvt. Ltd.",
-    date: "Dec 2024 - Feb 2026",
-    color: "orange",
-    highlights: [
-      { text: "Building {bold} for internal business workflows", bold: "AI-driven automation" },
-      { text: "Designing LLM-powered systems with focus on {bold}", bold: "reliability, cost, and latency" },
-      { text: "Collaborating cross-functionally to translate product requirements into deployable AI solutions" },
-    ],
-  },
-  {
-    role: "Full-Stack Engineer ",
+    role: "Software Engineer Intern",
     company: "RecursiveZero Pvt. Ltd.",
     companyUrl: "https://recursivezero.com/about/",
     date: "Jan 2024 - Jul 2025 · 1 yr 7 mos",
@@ -129,9 +123,8 @@ export const experiences: Experience[] = [
       { text: "Architected and shipped a {bold} end-to-end", bold: "multi-tenant B2B e-commerce platform" },
       { text: "Designed {bold} for buyers, sellers, and admins", bold: "secure authentication and RBAC" },
       { text: "Built high-throughput backend services for {bold}", bold: "catalogs, orders, and inventory" },
-      { text: "Improved API and query performance by {bold} through indexing and query optimization", bold: "around 40 percent" },
+      { text: "Improved API and query performance through indexing and query optimization" },
       { text: "Served as {bold} from system design to production deployment", bold: "technical owner" },
-      { text: "Mentored junior engineers, reviewed PRs and set engineering standards" },
     ],
   },
 ];
@@ -336,7 +329,6 @@ export const ClientProjects = [
     project: "Automatic Quotation System",
     description: "Created a system to generate and send vehicle quotations to customers via WhatsApp  in PDF format.",
     year: 2024,
-    impact: "Reduced manual workload by 70% and improved customer response time.",
   },
   {
     business: "IIB Institute, Latur",
@@ -350,7 +342,6 @@ export const ClientProjects = [
     project: "Automatic Quotation System",
     description: "Created a system to generate and send vehicle quotations to customers via WhatsApp  in PDF format.",
     year: 2025,
-    impact: "Reduced manual workload by 70% and improved customer response time",
   },
   {
     business: "Shree Shyam Bhoj Restaurant, Latur",
@@ -359,24 +350,4 @@ export const ClientProjects = [
     year: 2025,
     impact: "Customers can now check the daily menu online without needing to call the restaurant.",
   }
-]
-
-
-export const clientReviews: ClientReview[] = [
-  {
-    review:
-      "Rushi delivered an efficient, well-structured software solution for Prisha Motors. His technical skills, problem-solving mindset, and timely execution were impressive. We're very pleased with his work and look forward to future collaborations.",
-    by: "Amit Gilda",
-    profession: "MD - Prisha Motors",
-    rating: 5,
-  },
-
-  {
-    review:
-      "Rushi built a powerful Question Bank System for IIB Institute that made managing exam content—like formulas and diagrams extremely easy. The platform's ability to analyze individual student performance has been a game-changer for our faculty. His work was thoughtful, reliable, and impactful.",
-    by: "Shyamsundar Soni",
-    profession: "IIB Institute, Latur",
-    rating: 5,
-  },
-
 ]

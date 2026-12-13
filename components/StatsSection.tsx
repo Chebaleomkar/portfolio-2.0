@@ -5,7 +5,6 @@ import { useInView } from "framer-motion"
 import { ScrollReveal } from "./ScrollReveal"
 
 const stats = [
-  { value: 70, suffix: "%", label: "Automation", sublabel: "Efficiency Gained" },
   { value: 2, suffix: "+", label: "Years", sublabel: "Building Software" },
   { value: 30, suffix: "+", label: "Technologies", sublabel: "In My Stack" },
 ]

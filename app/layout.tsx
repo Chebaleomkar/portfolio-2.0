@@ -9,10 +9,10 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: `${Bio.name} — AI/ML Engineer | LLM Systems & Full-Stack Development`,
-  description: 'Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in LangChain, Python, Next.js, and intelligent automation.',
+  description: 'Omkar Chebale is an AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications. Specializing in Python, Next.js, and intelligent automation.',
   keywords: [
     'Omkar Chebale', 'AI ML Engineer', 'LLM developer', 'RAG systems',
-    'LangChain developer', 'machine learning engineer', 'Full-Stack Developer',
+    'machine learning engineer', 'Full-Stack Developer',
     'Next.js developer', 'Python AI developer', 'AI automation',
     'agentic workflows', 'MongoDB developer', 'TypeScript developer',
     'AI portfolio', 'LLM systems engineer',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://omkarchebale.vercel.app/'),
   openGraph: {
     title: `${Bio.name} — AI/ML Engineer | LLM Systems & Full-Stack Development`,
-    description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications with LangChain, Python, and Next.js.',
+    description: 'AI/ML Engineer building production-grade LLM systems, RAG pipelines, and scalable web applications with Python and Next.js.',
     url: 'https://omkarchebale.vercel.app/',
     siteName: `${Bio.name} — AI/ML Engineer Portfolio`,
     locale: 'en_IN',
